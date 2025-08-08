@@ -60,7 +60,8 @@ export default {
 
         console.log(response);
         console.log("hello world");
-        this.$router.push("/");
+        // this.$router.push("/");  // 이는 헤더가 created가 호출이 되지 않으므로, 일반 라우팅 방식으로 가야함
+        window.location.href = "/"; // 로그인 성공 후 메인 페이지로 이동
 
         alert("로그인이 완료되었습니다.");
         } catch (e) {
